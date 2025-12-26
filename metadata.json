@@ -1,0 +1,7 @@
+{
+  "name": "Ameva Infra India - Royal Digital Realm",
+  "description": "An ultra-luxury, immersive 3D digital experience for Ameva Infra India, featuring interactive architectural walkthroughs, holographic maps, and an AI-powered Royal Concierge.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
